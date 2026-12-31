@@ -22,6 +22,7 @@
 | [광고](advertising/README.md) | 광고 서버 로그, Kafka·Flume, HDFS·Hive, 배치·스트리밍 집계, 과금, Presto·Trino와 Redis 서빙, Spark vs Presto |
 | [증권](securities/README.md) | 시세 피드와 주문 유입, 원장과 틱 저장소(kdb+), 사전 리스크 체크, 매칭, 청산·결제, 실시간 시세 서빙, 광고 도메인과 비교 |
 | [의료](medical/README.md) | EMR·OCS·LIS·PACS 수집, HL7 v2·FHIR·DICOM, 임상 DB·PACS·CDW·OMOP CDM, 표준 용어 매핑과 가명처리, 심평원 청구, CDS·연구·마이헬스웨이 서빙, 광고·증권과 비교 |
+| [제조·스마트팩토리](manufacturing/README.md) | ISA-95 계층, OPC UA·Modbus·MQTT Sparkplug B 수집, 엣지 게이트웨이, 히스토리언·UNS·MES DB·레이크하우스, 알람·비전 검사·SPC·OEE·예지보전, MES·디지털 트윈·ERP와 설비 피드백, 퍼듀 모델 보안, 다른 세 도메인과 비교 |
 
 ## 도메인 추가 방법
 
