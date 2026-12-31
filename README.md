@@ -25,6 +25,7 @@
 | [제조·스마트팩토리](manufacturing/README.md) | ISA-95 계층, OPC UA·Modbus·MQTT Sparkplug B 수집, 엣지 게이트웨이, 히스토리언·UNS·MES DB·레이크하우스, 알람·비전 검사·SPC·OEE·예지보전, MES·디지털 트윈·ERP와 설비 피드백, 퍼듀 모델 보안, 다른 세 도메인과 비교 |
 | [물류·유통](logistics/README.md) | 주문(자사몰·마켓플레이스·POS)과 EDI·GS1(GTIN·SSCC·EPCIS) 수집, OMS·재고 원장·WMS·TMS와 Kafka, CDC·아웃박스, 채널 간 재고 정합성, 수요 예측·보충, 배차·경로 최적화(VRPTW), 도착 약속·배송 ETA·정산 서빙, 다른 네 도메인과 비교 |
 | [에너지·전력](energy/README.md) | SCADA·RTU·PMU와 IEC 61850 GOOSE·DNP3 수집, AMI 스마트미터, 실시간 DB·히스토리안·MDMS·시장 DB, 보호·EMS 상태추정·AGC, 수요·재생에너지 예측, 하루전시장과 제주 15분 실시간시장, 정산·요금, OT 보안, 광고·증권·의료와 비교 |
+| [암호화폐 거래소](crypto-exchange/README.md) | REST·WebSocket·FIX 주문 유입, 블록체인 노드와 컨펌 기반 입금, 실명계좌 원화 입금, 입력 로그(Raft) 기반 매칭 엔진, 오프체인 내부 원장, 핫·콜드월렛과 멀티시그·MPC, 선물 청산, 트래블룰·AML 출금 심사, 시세 배포와 준비금 증명, 가상자산이용자보호법, 광고·증권과 비교 |
 
 ## 도메인 추가 방법
 
