@@ -26,6 +26,7 @@
 | [물류·유통](logistics/README.md) | 주문(자사몰·마켓플레이스·POS)과 EDI·GS1(GTIN·SSCC·EPCIS) 수집, OMS·재고 원장·WMS·TMS와 Kafka, CDC·아웃박스, 채널 간 재고 정합성, 수요 예측·보충, 배차·경로 최적화(VRPTW), 도착 약속·배송 ETA·정산 서빙, 다른 네 도메인과 비교 |
 | [에너지·전력](energy/README.md) | SCADA·RTU·PMU와 IEC 61850 GOOSE·DNP3 수집, AMI 스마트미터, 실시간 DB·히스토리안·MDMS·시장 DB, 보호·EMS 상태추정·AGC, 수요·재생에너지 예측, 하루전시장과 제주 15분 실시간시장, 정산·요금, OT 보안, 광고·증권·의료와 비교 |
 | [암호화폐 거래소](crypto-exchange/README.md) | REST·WebSocket·FIX 주문 유입, 블록체인 노드와 컨펌 기반 입금, 실명계좌 원화 입금, 입력 로그(Raft) 기반 매칭 엔진, 오프체인 내부 원장, 핫·콜드월렛과 멀티시그·MPC, 선물 청산, 트래블룰·AML 출금 심사, 시세 배포와 준비금 증명, 가상자산이용자보호법, 광고·증권과 비교 |
+| [은행](banking/README.md) | 채널계·MCI·EAI·대외계(FEP) 수집, 계정계 원장과 정보계(ODS·DW·마트), 일마감 배치, 금융결제원 차액결제와 한은금융망(BOK-Wire+) RTGS, 신용평가모형(CSS), FDS·AML(CTR·STR), 오픈뱅킹·마이데이터 API, BCBS 239 규제 보고, 코어뱅킹 현대화(MSA·클라우드), 증권과 비교 |
 
 ## 도메인 추가 방법
 
