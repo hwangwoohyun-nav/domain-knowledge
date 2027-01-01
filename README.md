@@ -32,6 +32,7 @@
 | [통신](telecom/README.md) | 기지국·코어망(5G NSA·SA) 장비 로그와 PM 카운터(15분), 알람, 프로브 xDR, CDR과 중재(mediation), 가입자 DB(HSS·UDM·UDR), 빌링 원장과 CDR 레이크, 실시간 과금(Diameter Credit-Control·5G CHF 할당량), 레이팅·수익 보장, NWDAF 망 분석, 이탈 예측, 통신비밀보호법 보관기간·위치정보법, 2025년 가입자 DB·펨토셀 보안 사고, 광고와 비교 |
 | [공공·정부](public-sector/README.md) | 행정정보 공동이용(전자정부법 제36·42조, 181종)과 사전동의, 주민·사업자·주소·행정구역 기준 데이터와 원천 기관, 전자정부 표준프레임워크, 정부24·민원 간소화, 본인정보 제공요구(공공 마이데이터)와 스크래핑의 API 전환, 데이터기반행정법과 데이터통합관리 플랫폼, 가명 결합, 공공데이터포털·디지털서비스 개방, 국가망보안체계(N2SF) C·S·O 등급, 2025년 국정자원 화재와 A1~A4 등급별 복구 목표, 은행과 비교 |
 | [자동차·모빌리티](automotive/README.md) | 차량 내부망(CAN·CAN FD·차량 이더넷)과 존 아키텍처·SDV, 신호 카탈로그·디코더와 시간·조건 기반 수집 캠페인, 텔레매틱스 유닛(TCU), 차량 최신 상태·신호 시계열, OTA와 Uptane 이미지·디렉터 저장소, 자율주행 센서 로그(MCAP)·장면 인덱스·라벨링·시뮬레이션, 호출 플랫폼 H3 격자 매칭·서지 요금과 배차 알고리즘 제재, V2X(LTE-V2X), UN R155·R156과 국내 자동차 사이버보안 제도, 위치정보법, 제조·물류·통신과 비교 |
+| [제약·생명과학](pharma/README.md) | 탐색 연구·오믹스(NGS)와 LIMS·ELN·CDS, EDC(eCRF·CDASH)·IRT/RTSM·ePRO 수집, 임상 DB·CTMS·eTMF(TMF Reference Model), 데이터 정제·쿼리·DB 잠금, CDISC SDTM·ADaM·Define-XML, eCTD 허가 신청(FDA·식약처 v4.0), 약물감시 케이스 처리와 7일·15일 신속보고, MedDRA, E2B(R3) ICSR, 시그널 탐지(PRR·EBGM), 제약 MES·전자 배치 기록과 예외 기반 검토, 일련번호 보고(한국·EU FMD·DSCSA), RWD·RWE, 21 CFR Part 11·ALCOA+·ICH E6(R3) 감사 추적, 의료·제조와 비교 |
 
 ## 도메인 추가 방법
 
